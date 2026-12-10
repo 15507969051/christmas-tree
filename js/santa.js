@@ -211,7 +211,7 @@ export function createSantaSystem(scene, emitBurstFn) {
   let flying = false;
   let flyT = 0;
   let dropTimer = 0;
-  let autoCooldown = 28.0; // 开场落定后不久自动飞过一次，之后每隔 ~28 秒飞过一次
+  let autoCooldown = 10.0; // 开场落定后不久自动飞过一次，之后每隔 ~28 秒飞过一次
 
   function launchSanta() {
     flying = true;
